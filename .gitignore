@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+
+# Backend
+backend/__pycache__/
+backend/venv/
+backend/uploads/* 
+backend/.env
+
+# Frontend
+frontend/node_modules/ 
+frontend/.env
+frontend/data/*  
+frontend/images_pdf/* 
+
+# Env et secrets
+.env
+tokens.json
+*.key
+
+# OS/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs et data
+*.log
+
+# Docker (si ajouté)
+*.dockerignore
